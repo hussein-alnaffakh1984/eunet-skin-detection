@@ -1,0 +1,13 @@
+net,params_M,gflops,latency_ms_b1,images_per_s_b16,device
+unet,7.847,27.901,6.754,181.418,Tesla T4
+mlalf,7.854,28.867,7.374,155.035,Tesla T4
+ahp,8.154,28.236,7.054,165.976,Tesla T4
+mlalf_ahp,8.162,29.203,7.947,143.751,Tesla T4
+ahp2,9.526,30.388,7.836,147.121,Tesla T4
+mlalf_ahp2,9.533,31.355,8.716,129.17,Tesla T4
+deeplabv3plus,26.678,18.281,8.054,154.753,Tesla T4
+unetpp,39.347,186.573,36.13,39.782,Tesla T4
+segformer_b2,24.722,11.068,22.941,162.973,Tesla T4
+unetpp_imagenet,39.347,186.573,37.287,37.686,Tesla T4
+hyb_mlalf_ahp2,27.76,24.728,21.536,87.579,Tesla T4
+hyb_max,27.653,22.516,23.984,103.975,Tesla T4
