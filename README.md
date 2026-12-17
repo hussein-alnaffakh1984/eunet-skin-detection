@@ -15,7 +15,8 @@ The repository also contains APP (adaptive post-processing), the ablation models
 |---|---|
 | `eunet.py` | data loading, all networks, training, evaluation, statistics, illumination-shift test, failure analysis, efficiency measurement |
 | `data/` | result files of the runs reported in the paper (per-image results, summaries, paired tests, efficiency, HGR1 test, robustness, ablations, failure cases) |
-| `figures/make_figures.py` | regenerates the result figures of the paper from `data/` (`python3 make_figures.py` inside `figures/`) |
+| `figures/make_figures.py` | regenerates Figs. 1–3, 5, 6, 8 and 11 of the paper from `data/` (`python3 make_figures.py` inside `figures/`); Fig. 10 is drawn as well when the failure-case mosaics are available (see below) |
+| `figures/make_figures_extra.py` | regenerates Figs. 4, 7 and 9 and the paired tests of the illumination-shift protocol (`data/robustness_paired_d4geo.csv`) |
 | `requirements.txt` | Python packages |
 
 ## Requirements
@@ -68,3 +69,9 @@ Training settings (identical for every network): 256 × 256 input, Adam with lea
 ## License
 
 MIT License (see `LICENSE`).
+
+## Notes on the result files
+
+- `data/efficiency_v24.csv` is the timing reported in the paper (all networks, one session on a Tesla T4). `data/efficiency.csv` is an earlier timing session of the U-Net-type and comparison networks; batch-1 latencies of the larger networks differ between the two sessions by several milliseconds.
+- `data/robustness_d4geo_per_image.csv` belongs to the illumination-shift protocol (lightweight models trained without photometric augmentation); `data/robustness_summary_sd4.csv` gives the mean per-image Dice of the final models under the same transform.
+- The tables of the paper are computed from `data/results_per_image_sd4_tta.csv` and `data/external_HGR1_sd4.csv`: true-positive, false-positive and false-negative pixels are summed over the test images of a split, the metrics are computed from these sums, and mean and standard deviation are taken over the three splits.
