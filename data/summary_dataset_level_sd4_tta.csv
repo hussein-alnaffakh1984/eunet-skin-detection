@@ -39,6 +39,8 @@ FSD,segformer_b2__mlalf,0.9451,,1,0.8959,,1
 FSD,segformer_b2__mlalf+APP,0.9453,,1,0.8963,,1
 FSD,unetpp,0.9343,0.0012,3,0.8767,0.0022,3
 FSD,unetpp+APP,0.9327,0.0015,3,0.8739,0.0026,3
+FSD,unetpp_imagenet,0.9432,0.0012,3,0.8925,0.0022,3
+FSD,unetpp_imagenet+APP,0.941,0.001,3,0.8886,0.0017,3
 Pratheepan,M1,0.8715,0.0631,3,0.7759,0.0967,3
 Pratheepan,M2,0.8815,0.0572,3,0.7912,0.0899,3
 Pratheepan,M3,0.8985,0.0443,3,0.8176,0.072,3
@@ -77,6 +79,8 @@ Pratheepan,segformer_b2__mlalf,0.939,,1,0.885,,1
 Pratheepan,segformer_b2__mlalf+APP,0.9398,,1,0.8865,,1
 Pratheepan,unetpp,0.9062,0.0344,3,0.8297,0.0568,3
 Pratheepan,unetpp+APP,0.9038,0.0338,3,0.8256,0.0556,3
+Pratheepan,unetpp_imagenet,0.9296,0.0287,3,0.8694,0.0494,3
+Pratheepan,unetpp_imagenet+APP,0.9258,0.0264,3,0.8627,0.0453,3
 TDSD,M1,0.8767,0.006,3,0.7805,0.0095,3
 TDSD,M2,0.878,0.0063,3,0.7826,0.0099,3
 TDSD,M3,0.8877,0.0055,3,0.7981,0.0089,3
@@ -115,3 +119,5 @@ TDSD,segformer_b2__mlalf,0.9126,,1,0.8393,,1
 TDSD,segformer_b2__mlalf+APP,0.9124,,1,0.8388,,1
 TDSD,unetpp,0.8874,0.0056,3,0.7977,0.0091,3
 TDSD,unetpp+APP,0.8839,0.0077,3,0.792,0.0124,3
+TDSD,unetpp_imagenet,0.8991,0.0034,3,0.8166,0.0056,3
+TDSD,unetpp_imagenet+APP,0.8955,0.0051,3,0.8108,0.0084,3

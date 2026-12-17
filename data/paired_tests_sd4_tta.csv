@@ -31,8 +31,11 @@ FSD,M7v2 vs M7,1744,-0.00404,-0.00598,-0.0022,0.0
 FSD,M6v2 vs M3v2,1744,-0.00166,-0.00237,-0.00092,0.0
 FSD,M8v2 vs M7v2,1744,-0.00253,-0.0032,-0.00187,0.0
 FSD,M7v2 vs unetpp,1744,-0.00651,-0.00822,-0.00494,0.0
+FSD,M7v2 vs unetpp_imagenet,1744,-0.01754,-0.01994,-0.01524,0.0
 FSD,M7v2 vs deeplabv3plus,1744,-0.01169,-0.01409,-0.00938,0.0
 FSD,M7v2 vs segformer_b2,1744,-0.01919,-0.02195,-0.01665,0.0
+FSD,unetpp_imagenet vs unetpp,1744,0.01103,0.00895,0.01312,0.0
+FSD,hyb_mlalf_ahp2 vs unetpp_imagenet,1744,0.00745,0.00565,0.00951,0.0
 Pratheepan,M8 vs M1,36,0.04586,0.0279,0.06716,0.0
 Pratheepan,M8 vs M7,36,0.00657,-7e-05,0.0147,0.73857
 Pratheepan,M7 vs M1,36,0.03929,0.02128,0.06003,0.0
@@ -65,8 +68,11 @@ Pratheepan,M7v2 vs M7,36,0.00134,-0.01293,0.01735,0.54968
 Pratheepan,M6v2 vs M3v2,36,-0.00064,-0.00612,0.00452,0.65809
 Pratheepan,M8v2 vs M7v2,36,0.00303,-0.00267,0.00902,0.51892
 Pratheepan,M7v2 vs unetpp,36,-0.00772,-0.01675,0.0014,0.05355
+Pratheepan,M7v2 vs unetpp_imagenet,36,-0.04905,-0.06631,-0.03328,0.0
 Pratheepan,M7v2 vs deeplabv3plus,36,-0.02002,-0.03774,-0.00462,0.12664
 Pratheepan,M7v2 vs segformer_b2,36,-0.04105,-0.06179,-0.02197,1e-05
+Pratheepan,unetpp_imagenet vs unetpp,36,0.04133,0.02464,0.06062,0.0
+Pratheepan,hyb_mlalf_ahp2 vs unetpp_imagenet,36,0.01374,0.00159,0.03035,0.13477
 TDSD,M8 vs M1,249,0.00417,-0.00328,0.01129,0.19374
 TDSD,M8 vs M7,249,-0.00438,-0.00676,-0.00201,0.0
 TDSD,M7 vs M1,249,0.00855,0.00063,0.0159,0.0
@@ -99,5 +105,8 @@ TDSD,M7v2 vs M7,249,-0.00389,-0.01286,0.00461,0.00606
 TDSD,M6v2 vs M3v2,249,-0.00385,-0.00598,-0.0016,0.0
 TDSD,M8v2 vs M7v2,249,-0.00244,-0.0058,0.00167,0.0
 TDSD,M7v2 vs unetpp,249,-0.00646,-0.01498,0.00063,0.01728
+TDSD,M7v2 vs unetpp_imagenet,249,-0.01875,-0.02751,-0.01031,0.0
 TDSD,M7v2 vs deeplabv3plus,249,-0.01678,-0.02668,-0.00798,0.0
 TDSD,M7v2 vs segformer_b2,249,-0.03169,-0.04269,-0.02179,0.0
+TDSD,unetpp_imagenet vs unetpp,249,0.01229,0.00516,0.0198,0.0
+TDSD,hyb_mlalf_ahp2 vs unetpp_imagenet,249,0.01257,0.00642,0.01911,0.0
